@@ -653,18 +653,13 @@ BobItem is designed to give server owners creative freedom without unnecessary g
 Focus on creating your content and let BobItem handle the resource pack infrastructure.
 
 ---
+## 📜 License
 
-<details>
-<summary>📜 License & Development</summary>
+This project is licensed under the **MIT License**.
 
-Copyright © 2026 BiloliB. All Rights Reserved.
+- Free for personal and commercial use.
+- Modification and redistribution are permitted.
+- Copyright and license notices must be preserved.
+- Third-party content remains subject to its respective licenses.
 
-BobItem is free to use on personal and commercial Minecraft servers.
-
-The plugin's source code is currently private while development continues.
-
-The copyright notice applies to BobItem's original code and content. Third-party assets are governed by their respective licenses.
-
-Thank you for supporting BobItem and its development!
-
-</details>
+© 2025-2026 BiloliB
