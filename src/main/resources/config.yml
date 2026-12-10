@@ -1,0 +1,41 @@
+resource-pack:
+  namespace: bobitem
+  output-zip: bobitem-resourcepack.zip
+  description: "BobItem generated pack"
+  hosting:
+    enabled: true
+    bind-address: "0.0.0.0"
+    port: 8080
+    public-url: "http://127.0.0.1:8080"
+  required: true
+  prompt: "Install the resource pack to see custom items and blocks."
+
+auto-items:
+  enabled: true
+  material: PAPER
+  watch: true
+  scan-ticks: 20
+
+# Auto-register top-level PNG files in assets/textures/blocks/ as cube models.
+auto-blocks:
+  enabled: true
+  watch: true
+
+# Advanced engine. Existing slot numbers are never changed.
+block-engine:
+  extended-slots: false # opt in to 168 slots, additional vanilla mob-head note-state collisions possible
+  # Native carrier speed is scaled for every tool. Legacy custom-hardness-for-all-tools is ignored.
+  mining-debug: false # log native mining events and actual adjusted speed
+  native-placement-bridge: true # false uses API-only placement; some Paper versions require sneaking
+  cache-chunks: 256
+  durable-writes: false # true commits each mutation synchronously; slower but reduces unsaved DB changes (restart required)
+
+# TNT reward rules; protected blocks remain immune. No explosion XP.
+explosion:
+  tnt-drops: true
+
+# Protect custom IDs from accidental consumption or metadata transformations.
+# Set false to retain the original vanilla interaction behavior.
+item-interactions:
+  protect-crafting: true
+  protect-anvil: true

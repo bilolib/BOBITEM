@@ -1,0 +1,67 @@
+# Lowercase IDs. Choose texture (PNG cube) or model (Java block JSON).
+# Old entries containing only name and texture/model continue to work.
+# Stable slots are assigned automatically; never delete slots.properties.
+blocks:
+  ruby_block:
+    enabled: true
+    name: '&cRuby Block'
+    texture: ruby_block.png
+    # Opt in to natural generation. Only newly populated chunks are affected.
+    world-generation:
+      enabled: false
+      worlds: [world]
+      min-y: -64
+      max-y: 16
+      veins-per-chunk: 3
+      min-vein-size: 2
+      max-vein-size: 6
+      chance: 35.0
+      discard-on-air-exposure: 0.5
+      replace: [STONE, DEEPSLATE]
+      biomes: [ALL]
+    properties:
+      hardness: 3.0
+      unbreakable: false
+      blast-protected: true
+    mining:
+      tool: PICKAXE
+      minimum-tier: IRON
+      requires-correct-tool: true
+      efficiency: true
+      haste: true
+    drops:
+      - item: self
+        min-amount: 1
+        max-amount: 1
+        chance: 100.0
+        fortune: false
+    silk-touch:
+      enabled: true
+      drop-self: true
+    experience:
+      min: 0
+      max: 0
+    placement:
+      allow-top: true
+      allow-bottom: true
+      allow-sides: true
+    sounds:
+      place: 'minecraft:block.stone.place'
+      break: 'minecraft:block.stone.break'
+      hit: 'minecraft:block.stone.hit'
+      step: 'minecraft:block.stone.step'
+      fall: 'minecraft:block.stone.fall'
+  steel_block:
+    name: '&7Steel Block'
+    texture: steel_block.png
+    properties:
+      hardness: 5.0
+      blast-protected: true
+    mining:
+      tool: PICKAXE
+      minimum-tier: DIAMOND
+      requires-correct-tool: true
+    # Omitting drops returns the block itself; default XP is zero.
+  # pillar:
+  #   name: '&7Pillar'
+  #   model: pillar.json

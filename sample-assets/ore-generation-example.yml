@@ -1,0 +1,18 @@
+# Merge the world-generation section into your EXISTING ruby_block entry.
+# Do not replace the rest of your blocks.yml. Uses the bundled ruby_block.png.
+blocks:
+  ruby_block:
+    name: '&cRuby Block'
+    texture: ruby_block.png
+    world-generation:
+      enabled: true
+      worlds: [world]
+      min-y: -64
+      max-y: 16
+      veins-per-chunk: 3
+      min-vein-size: 2
+      max-vein-size: 6
+      chance: 35.0
+      discard-on-air-exposure: 0.5
+      replace: [STONE, DEEPSLATE]
+      biomes: [ALL]

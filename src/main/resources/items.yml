@@ -1,0 +1,50 @@
+items:
+  ice_pickaxe:
+    type: 2d
+    material: NETHERITE_PICKAXE
+    texture: ice_pickaxe.png
+    display-name: "&eIce Pickaxe"
+    lore:
+      - "&7A custom ice pickaxe"
+      - "&e2D PNG model"
+    unbreakable: true
+    glow: false
+  bob_mace:
+    type: 3d
+    material: MACE
+    texture: mace.png
+    model: bob_mace.json
+    display-name: "&6Bob Mace"
+    lore:
+      - "&7An example custom 3D model."
+      - "&ePowered by BobItem."
+    unbreakable: true
+    glow: false
+
+  warden_helmet:
+    type: 2d
+    material: DIAMOND_HELMET
+    texture: warden_helmet.png
+    display-name: "&bWarden Helmet"
+    armor-texture: warden_layer_1.png
+
+  warden_chestplate:
+    type: 2d
+    material: DIAMOND_CHESTPLATE
+    texture: warden_chestplate.png
+    display-name: "&bWarden Chestplate"
+    armor-texture: warden_layer_1.png
+
+  warden_leggings:
+    type: 2d
+    material: DIAMOND_LEGGINGS
+    texture: warden_leggings.png
+    display-name: "&bWarden Leggings"
+    armor-texture: warden_layer_2.png
+
+  warden_boots:
+    type: 2d
+    material: DIAMOND_BOOTS
+    texture: warden_boots.png
+    display-name: "&bWarden Boots"
+    armor-texture: warden_layer_1.png

@@ -1,0 +1,34 @@
+# Merge the ruby_ore entry into your existing blocks: section.
+# Reuses the bundled ruby PNG for demonstration; replace texture with a unique ore PNG if desired.
+blocks:
+  ruby_ore:
+    name: '&cRuby Ore'
+    texture: ruby_block.png
+    properties:
+      hardness: 3.0
+      blast-protected: true
+      unbreakable: false
+    mining:
+      tool: PICKAXE
+      minimum-tier: IRON
+      requires-correct-tool: true
+      efficiency: true
+      haste: true
+    drops:
+      - item: 'minecraft:emerald'
+        min-amount: 1
+        max-amount: 3
+        chance: 100.0
+        fortune: true
+      # Use 'bobitem:<your-item-id>' to drop your own item.
+      # Use 'bobblock:<your-block-id>' for another custom block.
+    silk-touch:
+      enabled: true
+      drop-self: true
+    experience:
+      min: 3
+      max: 7
+    placement:
+      allow-top: true
+      allow-bottom: true
+      allow-sides: true

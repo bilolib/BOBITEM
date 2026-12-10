@@ -1,0 +1,23 @@
+name: bobitem
+version: '1.0'
+main: dev.bilolib.bobitem.BobItem
+api-version: '26.3'
+author: BiloliB
+softdepend: [WorldGuard, WorldEdit]
+description: Custom items, blocks, armor and shields with automatic resource packs.
+commands:
+  bobitem:
+    description: Main BobItem command
+    usage: /bobitem <give|list|reload>
+    permission: bobitem.admin
+  bobblock:
+    description: Manage custom blocks
+    usage: /bobblock <give|list|reload|pack|ore|audit|status|backup>
+    permission: bobblock.admin
+permissions:
+  bobitem.admin:
+    description: Allows access to BobItem administration commands
+    default: op
+  bobblock.admin:
+    description: Allows access to BobBlock administration commands
+    default: op
