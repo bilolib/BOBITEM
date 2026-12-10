@@ -3,6 +3,16 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/bilolib/BOBITEM">
+    <img src="https://img.shields.io/badge/GitHub-Source-black?logo=github" alt="GitHub">
+  </a>
+  &nbsp;
+  <a href="https://github.com/bilolib/BOBITEM/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-blue?logo=opensourceinitiative" alt="MIT License">
+  </a>
+</p>
+
+<p align="center">
   <strong>Create. Customize. Unleash Your Creativity.</strong>
 </p>
 
