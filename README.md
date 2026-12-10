@@ -14,15 +14,6 @@
   Free • Automatic Resource Packs • No Client-Side Mods
 </p>
 
-<p align="center">
-  <img src="https://cdn.modrinth.com/data/cached_images/6972256032ea357dcc0fe20216f5a5592f7454d9.png" alt="Ruby" width="128" style="image-rendering: pixelated;">
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.modrinth.com/data/cached_images/d3ce735475d821915f507b3d3d8acc663e101ff7.png" alt="Pickaxe" width="128" style="image-rendering: pixelated;">
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.modrinth.com/data/cached_images/a2dc7d90a74be59f6aae1b4fe9218f4f8fe1389c_0.webp" alt="Warden" width="128" style="image-rendering: pixelated;">
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.modrinth.com/data/cached_images/7b4de63b1d46ce4e46fe7a13ced59fed162ad006.png" alt="Shield" width="128" style="image-rendering: pixelated;">
-</p>
 
 ## 🌟 What is BobItem?
 
