@@ -1,14 +1,19 @@
 <p align="center">
+  
   <img src="https://cdn.modrinth.com/data/cached_images/e56d5893ff8eb7106c2654f48e6f4901e6495008.png" alt="BobItem" width="400">
 </p>
 
+  
 <p align="center">
   <a href="https://github.com/bilolib/BOBITEM">
-    <img src="https://img.shields.io/badge/GitHub-Source-black?logo=github" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-Source-black?logo=github" alt="GitHub" />
   </a>
-  &nbsp;
   <a href="https://github.com/bilolib/BOBITEM/blob/main/LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-blue?logo=opensourceinitiative" alt="MIT License">
+    <img src="https://img.shields.io/badge/License-MIT-blue?logo=opensourceinitiative" alt="MIT License" />
+  </a>
+  <img src="https://img.shields.io/badge/Java-25-orange" alt="Java 25" />
+  <a href="https://papermc.io/">
+    <img src="https://img.shields.io/badge/Platform-Paper-blue" alt="Paper" />
   </a>
 </p>
 
@@ -24,6 +29,15 @@
   Free • Automatic Resource Packs • No Client-Side Mods
 </p>
 
+<p align="center">
+  <img src="https://cdn.modrinth.com/data/cached_images/6972256032ea357dcc0fe20216f5a5592f7454d9.png" alt="Ruby" width="128" style="image-rendering: pixelated;">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.modrinth.com/data/cached_images/d3ce735475d821915f507b3d3d8acc663e101ff7.png" alt="Pickaxe" width="128" style="image-rendering: pixelated;">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.modrinth.com/data/cached_images/a2dc7d90a74be59f6aae1b4fe9218f4f8fe1389c_0.webp" alt="Warden" width="128" style="image-rendering: pixelated;">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.modrinth.com/data/cached_images/7b4de63b1d46ce4e46fe7a13ced59fed162ad006.png" alt="Shield" width="128" style="image-rendering: pixelated;">
+</p>
 
 ## 🌟 What is BobItem?
 
@@ -661,15 +675,3 @@ BobItem is designed to give server owners creative freedom without unnecessary g
 - Free for personal and commercial Minecraft servers
 
 Focus on creating your content and let BobItem handle the resource pack infrastructure.
-
----
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
-- Free for personal and commercial use.
-- Modification and redistribution are permitted.
-- Copyright and license notices must be preserved.
-- Third-party content remains subject to its respective licenses.
-
-© 2025-2026 BiloliB
